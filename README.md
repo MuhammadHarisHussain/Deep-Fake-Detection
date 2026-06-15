@@ -143,10 +143,10 @@ python app.py
 # Team Members
 
 - Kinjal Panjwani  
-- Hibbah  
-- Fawad  
-- Haris  
-- Namish  
+- Hibbah Motten  
+- Fawad Haider 
+- Haris Hussain  
+- Namish Binte Khurshid 
 
 ---
 
